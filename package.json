@@ -14,12 +14,12 @@
     "@astrojs/sitemap": "^3.6.0",
     "@astrojs/starlight": "^0.37.0",
     "@astrojs/starlight-docsearch": "^0.6.1",
-    "astro": "^5.6.1",
+    "astro": "^7.1.1",
     "astro-mermaid": "^1.2.0",
-    "mermaid": "^11.12.2",
-    "sharp": "^0.34.2"
+    "mermaid": "^11.16.1",
+    "sharp": "^0.35.0"
   },
   "devDependencies": {
-    "vite": "^7.2.6"
+    "vite": "^7.3.5"
   }
 }
